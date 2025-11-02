@@ -1,0 +1,203 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 2rem;
+  font-family: 'Libre Franklin', sans-serif;
+  background-color: white;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.logo {
+  width: 70px;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+}
+
+.card-content h1 {
+  color: gray;
+  font-weight: 300;
+  font-size: 2rem;
+  margin-bottom: .5rem;
+}
+
+.card-content h1 span {
+  color: black;
+  font-weight: 700;
+}
+
+.card-content p {
+  font-size: 16px;
+  color: hsl(209, 33%, 12%);
+  margin-bottom: 1.5rem;
+}
+
+.card-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 3rem;
+  width: 100%;
+}
+
+#notifyForm {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.8rem;
+  width: 100%;
+}
+
+#email {
+  border: 1px solid hsl(223, 100%, 88%);
+  border-radius: 25px;
+  padding: 0.8rem 1.5rem;
+  width: 280px;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+#email::placeholder {
+  color: gray;
+}
+
+.btn {
+  border-radius: 25px;
+  background-color: rgb(77, 123, 243);
+  color: white;
+  padding: 0rem 1.5rem;
+  height: 2.8rem;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: hsl(223, 87%, 70%);
+}
+
+#result {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  height: 1rem;
+}
+
+.card-mid img {
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 2rem;
+}
+
+.card-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-icons a {
+  border: 1px solid lightgray;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.card-icons a:hover {
+  background-color: hsl(223, 87%, 70%);
+  color: white;
+  border-color: hsl(223, 87%, 70%);
+  transform: scale(1.1);
+}
+
+.card-icons i {
+  color: #1e2be6;
+}
+
+.card-icons a:hover i {
+  color: white;
+}
+
+.card-rights p {
+  color: hsl(0, 0%, 59%);
+  font-size: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+a{
+  list-style: none;
+  text-decoration: none;
+}
+
+
+@media (max-width: 768px) {
+
+  #notifyForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 6px; /* بدل margin-bottom للفصل بينهم بمسافة صغيرة */
+  }
+
+  #email,
+  .btn {
+    width: 90vw;             /* عرض متجاوب مع الشاشة */
+    max-width: 350px;        /* أقصى عرض */
+    height: 45px;            /* نفس الارتفاع */
+    box-sizing: border-box;  /* يخلي البوردر والبادينج جزء من العرض */
+    border-radius: 25px;
+    display: block;
+  }
+
+  #email {
+    border: 1px solid #ccc;
+    padding: 10px;
+  }
+
+  .btn {
+    border: none;
+  }
+
+  #result {
+    width: 90vw;
+    max-width: 350px;
+    text-align: center;
+  }
+}
+
+
+/* ===================================== */
+/* 🖥️ للشاشات الكبيرة */
+/* ===================================== */
+@media (min-width: 1024px) {
+  .card {
+    max-width: 650px;
+  }
+
+  .card-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .card-content p {
+    font-size: 18px;
+  }
+
+  #email {
+    width: 320px;
+  }
+}
